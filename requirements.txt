@@ -1,0 +1,12 @@
+﻿transformers==4.44.2
+torch>=2.3.0
+accelerate
+bitsandbytes
+faiss-cpu
+fastapi
+uvicorn
+python-dotenv
+requests
+beautifulsoup4
+playwright
+fastembed
